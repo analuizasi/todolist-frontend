@@ -220,4 +220,5 @@ Curso / Unidade: SENAC Minas — UC03
 **Lembrete importante para os dois projetos:**
 1. Esse texto acima vai no `README.md` da pasta **`todo-list-main-primeira-etapa`** (seu front-end)[cite: 6].
 2. Para o seu back-end (`todo-list-backend-analuiza`), lembre-se de colar aquele outro `README.md` do back-end dentro do `README.md` da pasta de cima (**`todo-list-backend-analuiza`**), salvar (`Ctrl + S`) e rodar `git add README.md`, `git commit -m "docs: atualiza README"` e `git push -f origin main` para que apareça no seu GitHub[cite: 5, 6].#   t o d o l i s t - f r o n t e n d  
+ #   t o d o l i s t - f r o n t e n d  
  
